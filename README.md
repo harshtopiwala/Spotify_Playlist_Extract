@@ -82,14 +82,14 @@ Free, instant, no approval process. Takes about two minutes.
 - **App naming:** any name beginning with `Spot` is refused. `Spotify Details Fetcher` fails; `Track Metadata Fetcher` is accepted.
 - **Redirect URI:** Spotify no longer accepts the hostname `localhost` — use the literal loopback address `127.0.0.1`. This project never actually uses the URI (the Client Credentials flow doesn't redirect), but the field is mandatory.
 
-> ⚠️ **Never commit your Client Secret.** It's a password. This repo's `.gitignore` excludes `.ipynb_checkpoints/`, since Jupyter's autosave snapshots are a common source of accidental credential leaks. If a secret has ever been committed, rotate it in the dashboard — deleting the file doesn't clear git history.
+> ⚠️ **Never commit  Client Secret.** It's a password. This repo's `.gitignore` excludes `.ipynb_checkpoints/`, since Jupyter's autosave snapshots are a common source of accidental credential leaks. If a secret has ever been committed, rotate it in the dashboard — deleting the file doesn't clear git history.
 
 ---
 
 ## Installation
 
 ```bash
-git clone https://github.com/[your-username]/spotify-playlist-extract.git
+git clone https://github.com/harshtopiwala/spotify-playlist-extract.git
 cd spotify-playlist-extract
 pip install -r requirements.txt
 ```
